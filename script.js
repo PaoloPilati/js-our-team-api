@@ -1,12 +1,8 @@
-//L'idea è creare un'unica funzione da utilizzare per creare ogni card, a prescindere da come viene creata:
-// 1. Creare una card a partire da un oggetto
-// 2. Ciclo for per passare i singoli oggetti
-// 3. Collegamento input-form > JS
 
 // Array/Form ---> Funzione ---> Generazione card nel dom
 
-//dichiarazione variabili
 
+//dichiarazione variabili
 const profileRecipient = document.getElementById("profile-recipient");
 
 const formInput = document.querySelector("form");
@@ -15,7 +11,8 @@ const jobRole = document.getElementById("job-role");
 const emailAddress = document.getElementById("email-address");
 const portrait = document.getElementById("portrait");
 
-const teamMembers = [
+let teamMembers = [];
+/*[
   {
     name: "Marco Bianchi",
     role: "Designer",
@@ -53,7 +50,7 @@ const teamMembers = [
     img: "img/female3.png"
   }
 
-];
+];*/
 
 //destructuring ogg. letterali
 //const { name, role, email, img } = profileObj;
@@ -83,7 +80,7 @@ const createCard = (object) => {
   return newCard; 
 }
 
-createCard(teamMembers);
+//createCard(teamMembers);
 
 // COLLEGAMENTO E POSIZIONAMENTO DIV(CARD)-->HTML
 function renderProfiles(array) {
@@ -94,8 +91,13 @@ function renderProfiles(array) {
   }
 }
 
-renderProfiles(teamMembers);
-
+//CHIAMATA API
+axios.get("https://boolean-teachers.github.io/mock/api/members/")
+.then( response => {
+  teamMembers = response.data;
+  renderProfiles(teamMembers);
+})
+.catch(error => console.error(error));
 
 // Collegamento form-JS
 formInput.addEventListener("submit", function (event) {
