@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Exercise</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nerko+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css" type="text/css">
+</head>
+<body>
+
+  <main>
+    <div class="container min-vh-100">
+      <div class="row justify-content-center">
+        <h1 class="col-12 text-center py-4">
+          Meet our Team
+        </h1>
+        <p class="col-10 mb-5">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquam ea a cum, quaerat placeat ullam sed amet enim vel modi iusto sit dolor suscipit quibusdam libero repellat. Tempore, placeat non.
+        </p>
+      </div>
+
+      <!-- Card -->
+      <section class="row justify-content-center" id="profile-recipient">
+  
+      </section>
+
+      <section class="row py-5">
+        <form class="col-10 col-md-8 col-lg-6">
+          <fieldset>
+            <legend class="mb-3">Compila e aggiungi una card</legend>
+            <div class="mb-3">
+              <label for="full-name" class="form-label">
+                Nome e cognome
+              </label>
+              <input class="form-control" type="text" id="full-name" name="fullName" placeholder="ad es. Mario Rossi" required>
+            </div>
+
+            <!-- Ruolo -->
+            <div class="mb-3">
+              <label for="job-role" class="form-label">
+                Professione
+              </label>
+              <input class="form-control" type="text" id="job-role" name="jobRole" placeholder="ad es. Front-end Developer" required>
+            </div>
+
+            <!-- E-mail -->
+            <div class="mb-3">
+              <label for="email-address" class="form-label">
+                E-mail
+              </label>
+              <input class="form-control" type="email" id="email-address" name="emailAddress" placeholder="esempio@email.com" required>
+            </div>
+
+            <!-- Immagine -->
+            <div class="mb-4">
+              <label for="portrait" class="form-label">
+                Immagine
+              </label>
+              <input class="form-control" type="file" id="portrait">
+            </div>
+
+            <div class="d-flex gap-3">
+              <button type="submit" class="btn btn-success">
+                Aggiungi
+              </button>
+              <button type="reset" class="btn btn-danger">
+                Reset
+              </button>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+    </div>
+
+  </main>
+   <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
